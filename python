@@ -1,0 +1,5 @@
+age = 25
+height = 5.5
+name = "ami"
+
+print("age:{age},height:{height},name:{name}")
